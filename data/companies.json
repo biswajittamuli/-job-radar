@@ -2,15 +2,15 @@
  "100ms": {
   "ats": "lever",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
    "lever:100ms:4c9f19c7-4432-4394-ba93-167319c68adc": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "AI Engineer – AI Agents (Healthcare)",
     "url": "https://jobs.lever.co/100ms/4c9f19c7-4432-4394-ba93-167319c68adc"
    }
@@ -25,7 +25,7 @@
  },
  "AbhiBus": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -39,7 +39,7 @@
  },
  "Acko": {
   "ats": "kula",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -53,21 +53,21 @@
  },
  "Adyen": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Agoda": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Airbnb": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -75,8 +75,8 @@
  "Amazon": {
   "ats": "amazon",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 20,
   "open_intern": 0,
   "seen": {
@@ -90,21 +90,21 @@
    "amazon:amazon:10470829": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Dev Engineer I FTC",
     "url": "https://www.amazon.jobs/en/jobs/10470829/software-dev-engineer-i-ftc"
    },
    "amazon:amazon:10503821": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Optical Network Development Engineer , Capacity Restoration Team",
     "url": "https://www.amazon.jobs/en/jobs/10503821/optical-network-development-engineer-capacity-restoration-team"
    },
    "amazon:amazon:10522139": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "System Development Engineer I, Amazon",
     "url": "https://www.amazon.jobs/en/jobs/10522139/system-development-engineer-i-amazon"
    },
@@ -118,7 +118,7 @@
    "amazon:amazon:10551515": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Dev Engineer I FTC",
     "url": "https://www.amazon.jobs/en/jobs/10551515/software-dev-engineer-i-ftc"
    },
@@ -132,42 +132,42 @@
    "amazon:amazon:10561005": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Development Engineer, Time & Pay Innovation",
     "url": "https://www.amazon.jobs/en/jobs/10561005/software-development-engineer-time-pay-innovation"
    },
    "amazon:amazon:10561007": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Development Engineer, Time & Pay Innovation",
     "url": "https://www.amazon.jobs/en/jobs/10561007/software-development-engineer-time-pay-innovation"
    },
    "amazon:amazon:10565538": {
     "first_seen": "2026-12-01T04:06:25+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Data Engineer I, Business Data Technologies",
     "url": "https://www.amazon.jobs/en/jobs/10565538/data-engineer-i-business-data-technologies"
    },
    "amazon:amazon:10576573": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "System Development Engineer I, Amazon",
     "url": "https://www.amazon.jobs/en/jobs/10576573/system-development-engineer-i-amazon"
    },
    "amazon:amazon:10580008": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Development Engineer I",
     "url": "https://www.amazon.jobs/en/jobs/10580008/software-development-engineer-i"
    },
    "amazon:amazon:10580010": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Development Engineer I FTC",
     "url": "https://www.amazon.jobs/en/jobs/10580010/software-development-engineer-i-ftc"
    },
@@ -195,7 +195,7 @@
    "amazon:amazon:10597397": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Data Engineer I, SPIV Data Engineering",
     "url": "https://www.amazon.jobs/en/jobs/10597397/data-engineer-i-spiv-data-engineering"
    },
@@ -216,14 +216,14 @@
    "amazon:amazon:10605737": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Dev Engineer I, L4",
     "url": "https://www.amazon.jobs/en/jobs/10605737/software-dev-engineer-i-l4"
    },
    "amazon:amazon:10609447": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Data Engineer, FinOps FP&A",
     "url": "https://www.amazon.jobs/en/jobs/10609447/data-engineer-finops-fp-a"
    },
@@ -237,49 +237,49 @@
    "amazon:amazon:10616535": {
     "first_seen": "2026-12-02T23:16:24+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Development Engineer - Contractor, RoW SC Tech",
     "url": "https://www.amazon.jobs/en/jobs/10616535/software-development-engineer-contractor-row-sc-tech"
    },
    "amazon:amazon:10616803": {
     "first_seen": "2026-12-08T17:05:00+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Data Engineer I",
     "url": "https://www.amazon.jobs/en/jobs/10616803/data-engineer-i"
    },
    "amazon:amazon:10620761": {
     "first_seen": "2026-12-04T14:04:58+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Data Engineer I, ISS Central Science and Analytics",
     "url": "https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics"
    },
    "amazon:amazon:10624190": {
     "first_seen": "2026-12-09T13:27:14+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Data Engineer I, Translation Services Data and Analytics",
     "url": "https://www.amazon.jobs/en/jobs/10624190/data-engineer-i-translation-services-data-and-analytics"
    },
    "amazon:amazon:10627460": {
     "first_seen": "2026-12-13T14:54:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Development Engineer, Time & Pay Innovation",
     "url": "https://www.amazon.jobs/en/jobs/10627460/software-development-engineer-time-pay-innovation"
    },
    "amazon:amazon:3203393": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Development Engineer - Test II, Alexa Endpoint Experiences",
     "url": "https://www.amazon.jobs/en/jobs/3203393/software-development-engineer-test-ii-alexa-endpoint-experiences"
    },
    "amazon:amazon:3205651": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Security Engineer, Stores Application Security",
     "url": "https://www.amazon.jobs/en/jobs/3205651/security-engineer-stores-application-security"
    }
@@ -287,7 +287,7 @@
  },
  "Amdocs": {
   "ats": "eightfold",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -295,9 +295,9 @@
  "American Express": {
   "ats": "oracle_hcm",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
-  "open_entry": 3,
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
+  "open_entry": 4,
   "open_intern": 0,
   "seen": {
    "oracle_hcm:american-express:26016183": {
@@ -317,43 +317,50 @@
    "oracle_hcm:american-express:26016777": {
     "first_seen": "2026-12-15T20:49:10+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Data Engineer I",
     "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016777"
    },
    "oracle_hcm:american-express:26017556": {
     "first_seen": "2026-12-16T21:53:40+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Analyst-Data Science",
     "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017556"
    },
    "oracle_hcm:american-express:26017692": {
     "first_seen": "2026-12-17T15:59:25+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "AI Engineer I",
     "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017692"
+   },
+   "oracle_hcm:american-express:26018335": {
+    "first_seen": "2026-12-18T07:03:53+00:00",
+    "kind": "entry",
+    "last_seen": "2026-12-18T07:03:53+00:00",
+    "title": "Data Engineer I",
+    "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018335"
    }
   }
  },
  "Anthropic": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Applied Materials": {
   "ats": "eightfold",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Aspora": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -361,7 +368,7 @@
  "AstraZeneca": {
   "ats": "eightfold",
   "first_fresher_seen": "2026-12-02T00:13:18+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-02T00:13:18+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -377,14 +384,14 @@
  },
  "Ati Motors": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Atlan": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -392,10 +399,10 @@
  "Atlassian": {
   "ats": "atlassian",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-17T15:59:25+00:00",
   "open_entry": 0,
-  "open_intern": 2,
+  "open_intern": 0,
   "seen": {
    "atlassian:atlassian:25566": {
     "first_seen": "2026-11-25T13:56:51+00:00",
@@ -429,14 +436,14 @@
  },
  "Autodesk": {
   "ats": "eightfold",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "BYJU'S": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -450,21 +457,21 @@
  },
  "BharatPe": {
   "ats": "freshteam",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Binance": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Brex": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -472,7 +479,7 @@
  "Bristol Myers Squibb": {
   "ats": "eightfold",
   "first_fresher_seen": "2026-11-26T09:04:18+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-17T07:41:18+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -509,7 +516,7 @@
  },
  "Bureau": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -517,15 +524,15 @@
  "CRED": {
   "ats": "lever",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
    "lever:cred:913a6616-78c9-4ca3-8c92-67ddea8a80df": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "fraud analytics engineer",
     "url": "https://jobs.lever.co/cred/913a6616-78c9-4ca3-8c92-67ddea8a80df"
    }
@@ -541,8 +548,8 @@
  "Capgemini": {
   "ats": "capgemini",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
@@ -563,7 +570,7 @@
    "capgemini:capgemini:555246-en_GB": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Test Automation BDD , Robot Framework",
     "url": "https://careers.capgemini.com/job/Bangalore-Test-Automation-BDD-%2C-Robot-Framework/1458685033/?feedId=388633&utm_source=CareerSite&tcsource=apply"
    },
@@ -578,7 +585,7 @@
  },
  "Cars24": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -586,8 +593,8 @@
  "Cashfree": {
   "ats": "kula",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
@@ -601,7 +608,7 @@
    "kula:cashfree:5565": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Development Engineer 1",
     "url": "https://careers.kula.ai/cashfree/5565"
    },
@@ -616,14 +623,14 @@
  },
  "Celigo": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Cisco": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -631,9 +638,9 @@
  "Citi": {
   "ats": "eightfold",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-16T21:53:40+00:00",
-  "open_entry": 0,
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
+  "open_entry": 2,
   "open_intern": 0,
   "seen": {
    "eightfold:citi:859036678263": {
@@ -706,12 +713,26 @@
     "title": "Data Engineer - Big Data, Spark, Python, and Scala",
     "url": "https://citi.eightfold.ai/careers/job/859039274416"
    },
+   "eightfold:citi:859039295957": {
+    "first_seen": "2026-12-18T07:03:53+00:00",
+    "kind": "entry",
+    "last_seen": "2026-12-18T07:03:53+00:00",
+    "title": "Java Backend Developer-Legacy Application",
+    "url": "https://citi.eightfold.ai/careers/job/859039295957"
+   },
    "eightfold:citi:859039306053": {
     "first_seen": "2026-12-10T21:14:05+00:00",
     "kind": "entry",
     "last_seen": "2026-12-15T20:49:10+00:00",
     "title": "Application Development Programmer Analyst (Python Applications)",
     "url": "https://citi.eightfold.ai/careers/job/859039306053"
+   },
+   "eightfold:citi:859039372554": {
+    "first_seen": "2026-12-18T07:03:53+00:00",
+    "kind": "entry",
+    "last_seen": "2026-12-18T07:03:53+00:00",
+    "title": "Java Full Stack Developer – Spring Boot & Angular",
+    "url": "https://citi.eightfold.ai/careers/job/859039372554"
    },
    "eightfold:citi:859039395994": {
     "first_seen": "2026-12-15T20:49:10+00:00",
@@ -724,49 +745,49 @@
  },
  "CityMall": {
   "ats": "freshteam",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "CleverTap": {
   "ats": "kula",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "ClickPost": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "ClickUp": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Cloudflare": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Cohere": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Coinbase": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -774,15 +795,15 @@
  "Commvault": {
   "ats": "greenhouse",
   "first_fresher_seen": "2026-12-09T13:27:14+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
    "greenhouse:commvault:5391562008": {
     "first_seen": "2026-12-09T13:27:14+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Gainsight Engineer",
     "url": "https://job-boards.greenhouse.io/commvault/jobs/5391562008"
    }
@@ -790,7 +811,7 @@
  },
  "Composio": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -798,29 +819,29 @@
  "Continental": {
   "ats": "smartrecruiters",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 3,
   "open_intern": 0,
   "seen": {
    "smartrecruiters:continental:744000047118282": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "L3 Network Engineer (m/f/d)",
     "url": "https://jobs.smartrecruiters.com/Continental/744000047118282"
    },
    "smartrecruiters:continental:744000048934665": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "L3 Network Engineer (Access Services) (m/f/d)",
     "url": "https://jobs.smartrecruiters.com/Continental/744000048934665"
    },
    "smartrecruiters:continental:744000148716589": {
     "first_seen": "2026-12-10T04:28:31+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "IT B2B/EDI Developer",
     "url": "https://jobs.smartrecruiters.com/Continental/744000148716589"
    }
@@ -828,21 +849,21 @@
  },
  "Couchbase": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Coupa": {
   "ats": "lever",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Coursera": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -856,70 +877,70 @@
  },
  "Cutshort": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "CynLr": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Databricks": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Datadog": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Deel": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Deliveroo": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Dell": {
   "ats": "oracle_hcm",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Delta Exchange": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "DevRev": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Dezerv": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -927,7 +948,7 @@
  "Digantara": {
   "ats": "kula",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-11T17:00:06+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -950,21 +971,21 @@
  },
  "Ditto Insurance": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "DoorDash": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Druva": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -972,15 +993,15 @@
  "Eaton": {
   "ats": "eightfold",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 6,
   "open_intern": 0,
   "seen": {
    "eightfold:eaton:687239390396": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Engineer M&S ESA- Structural Dynamics",
     "url": "https://eaton.eightfold.ai/careers/job/687239390396"
    },
@@ -1008,7 +1029,7 @@
    "eightfold:eaton:687239980688": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Engineer- Electromagnetics",
     "url": "https://eaton.eightfold.ai/careers/job/687239980688"
    },
@@ -1043,7 +1064,7 @@
    "eightfold:eaton:687240010318": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Associate Engineer - Reliability",
     "url": "https://eaton.eightfold.ai/careers/job/687240010318"
    },
@@ -1064,7 +1085,7 @@
    "eightfold:eaton:687240038159": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Associate Engineer - Factory Simulation",
     "url": "https://eaton.eightfold.ai/careers/job/687240038159"
    },
@@ -1078,14 +1099,14 @@
    "eightfold:eaton:687240100234": {
     "first_seen": "2026-12-04T02:27:52+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Associate Engineer - Factory Simulation",
     "url": "https://eaton.eightfold.ai/careers/job/687240100234"
    },
    "eightfold:eaton:687240748881": {
     "first_seen": "2026-12-17T15:59:25+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Engineer - Product Stewardship and Sustainability",
     "url": "https://eaton.eightfold.ai/careers/job/687240748881"
    }
@@ -1093,14 +1114,14 @@
  },
  "Eka Care": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Elastic": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -1108,29 +1129,29 @@
  "Eloelo": {
   "ats": "keka",
   "first_fresher_seen": "2026-12-17T07:41:18+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 3,
   "open_intern": 0,
   "seen": {
    "keka:eloelo:174451": {
     "first_seen": "2026-12-17T07:41:18+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Applied AI Engineer, Agent Systems",
     "url": "https://eloelo.keka.com/careers/jobdetails/174451"
    },
    "keka:eloelo:174452": {
     "first_seen": "2026-12-17T07:41:18+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Applied AI Engineer, Integrations & Workflows",
     "url": "https://eloelo.keka.com/careers/jobdetails/174452"
    },
    "keka:eloelo:174453": {
     "first_seen": "2026-12-17T07:41:18+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Applied AI Engineer, Voice & TTS",
     "url": "https://eloelo.keka.com/careers/jobdetails/174453"
    }
@@ -1138,28 +1159,28 @@
  },
  "Elsevier": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Ema": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Endava": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Equal Experts": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -1167,11 +1188,18 @@
  "Ericsson": {
   "ats": "eightfold",
   "first_fresher_seen": "2026-12-07T10:25:33+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
-  "open_entry": 4,
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
+  "open_entry": 5,
   "open_intern": 0,
   "seen": {
+   "eightfold:ericsson:563121777619018": {
+    "first_seen": "2026-12-18T07:03:53+00:00",
+    "kind": "entry",
+    "last_seen": "2026-12-18T07:03:53+00:00",
+    "title": "Automation Engineer- MATE",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121777619018"
+   },
    "eightfold:ericsson:563121777703992": {
     "first_seen": "2026-12-07T10:25:33+00:00",
     "kind": "entry",
@@ -1182,7 +1210,7 @@
    "eightfold:ericsson:563121777706046": {
     "first_seen": "2026-12-09T13:27:14+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Field Dispatch Engineer",
     "url": "https://ericsson.eightfold.ai/careers/job/563121777706046"
    },
@@ -1196,21 +1224,21 @@
    "eightfold:ericsson:563121777799674": {
     "first_seen": "2026-12-16T12:49:03+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Field Dispatch Engineer",
     "url": "https://ericsson.eightfold.ai/careers/job/563121777799674"
    },
    "eightfold:ericsson:563121777805562": {
     "first_seen": "2026-12-17T15:59:25+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "DLP Engineer",
     "url": "https://ericsson.eightfold.ai/careers/job/563121777805562"
    },
    "eightfold:ericsson:563121777805565": {
     "first_seen": "2026-12-17T15:59:25+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "DLP Engineer",
     "url": "https://ericsson.eightfold.ai/careers/job/563121777805565"
    }
@@ -1218,21 +1246,21 @@
  },
  "Everstage": {
   "ats": "freshteam",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Experian": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Extreme Networks": {
   "ats": "lever",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -1240,15 +1268,15 @@
  "Falcon": {
   "ats": "keka",
   "first_fresher_seen": "2026-11-26T09:04:18+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
    "keka:falcon:171032": {
     "first_seen": "2026-11-26T09:04:18+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "SDET – I (Software Development Engineer in Test)",
     "url": "https://falcon.keka.com/careers/jobdetails/171032"
    }
@@ -1257,8 +1285,8 @@
  "FamPay": {
   "ats": "lever",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 1,
   "seen": {
@@ -1272,7 +1300,7 @@
    "lever:fampay:bbbbbfd2-1855-4991-82d5-84ef57607c24": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "intern",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Security Engineer Intern",
     "url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24"
    },
@@ -1287,21 +1315,21 @@
  },
  "Fi Money": {
   "ats": "lever",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Figma": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Fivetran": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -1315,14 +1343,14 @@
  },
  "Freshworks": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Fyers": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -1330,7 +1358,7 @@
  "GE HealthCare": {
   "ats": "workday",
   "first_fresher_seen": "2026-11-26T09:04:18+00:00",
-  "last_checked": "2026-12-17T07:41:18+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-01T04:06:25+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -1347,15 +1375,15 @@
  "GeeksforGeeks": {
   "ats": "webpage",
   "first_fresher_seen": "2026-11-26T09:04:18+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
    "webpage:geeksforgeeks:https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010849002/SDE--1?source=CareerSite": {
     "first_seen": "2026-11-26T09:04:18+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "SDE -1",
     "url": "https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010849002/SDE--1?source=CareerSite"
    }
@@ -1363,28 +1391,28 @@
  },
  "Genpact": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "GitLab": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Glance": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "GoKwik": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -1392,8 +1420,8 @@
  "Google": {
   "ats": "google",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 3,
   "open_intern": 0,
   "seen": {
@@ -1407,7 +1435,7 @@
    "google:google:111448128854336198": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Data Engineer",
     "url": "https://www.google.com/about/careers/applications/jobs/results/111448128854336198-data-engineer"
    },
@@ -1435,7 +1463,7 @@
    "google:google:142947946210435782": {
     "first_seen": "2026-12-11T17:00:06+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Engineer, Security/Privacy",
     "url": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-security-privacy"
    },
@@ -1449,7 +1477,7 @@
    "google:google:96475915810153158": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Data Engineer",
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
@@ -1457,28 +1485,28 @@
  },
  "Grab": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Groww": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "HP": {
   "ats": "eightfold",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "HackerEarth": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -1486,7 +1514,7 @@
  "HackerRank": {
   "ats": "greenhouse",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-07T10:25:33+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -1502,21 +1530,21 @@
  },
  "Haleon": {
   "ats": "eightfold",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Haptik": {
   "ats": "freshteam",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Harness": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -1524,8 +1552,8 @@
  "Hevo Data": {
   "ats": "lever",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 2,
   "open_intern": 1,
   "seen": {
@@ -1539,21 +1567,21 @@
    "lever:hevo-data:4eccaf98-ba19-42ea-b040-e0976d4dadfe": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Associate SDE",
     "url": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe"
    },
    "lever:hevo-data:6cbbe304-e065-4711-bf3e-756795d2bc2a": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "SDE I",
     "url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a"
    },
    "lever:hevo-data:993a3ed3-3014-432f-b0f4-28d300d58d9a": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "intern",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Associate Software Development Engineer (SDE) Intern",
     "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a"
    }
@@ -1561,7 +1589,7 @@
  },
  "HighRadius": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -1569,8 +1597,8 @@
  "Honeywell": {
   "ats": "oracle_hcm",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
@@ -1654,7 +1682,7 @@
    "oracle_hcm:honeywell:162410": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Engr I - C++",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162410"
    },
@@ -1669,35 +1697,35 @@
  },
  "Housing.com": {
   "ats": "freshteam",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Icertis": {
   "ats": "oracle_hcm",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "InMobi": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Inc42": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Increff": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -1705,22 +1733,22 @@
  "Infineon": {
   "ats": "eightfold",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 2,
   "open_intern": 0,
   "seen": {
    "eightfold:infineon:563808971932857": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Junior Software Developer (Contract)",
     "url": "https://infineon.eightfold.ai/careers/job/563808971932857"
    },
    "eightfold:infineon:563808971932858": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Junior Software Developer (Contract)",
     "url": "https://infineon.eightfold.ai/careers/job/563808971932858"
    },
@@ -1735,14 +1763,14 @@
  },
  "Inshorts": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Instamojo": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -1750,9 +1778,9 @@
  "Intel": {
   "ats": "workday",
   "first_fresher_seen": "2026-12-06T18:08:04+00:00",
-  "last_checked": "2026-12-15T20:49:10+00:00",
-  "last_fresher_seen": "2026-12-06T18:08:04+00:00",
-  "open_entry": 0,
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
+  "open_entry": 1,
   "open_intern": 0,
   "seen": {
    "workday:intel:/job/India-Bangalore/College-Graduate-Engineer_JR0278171": {
@@ -1761,21 +1789,28 @@
     "last_seen": "2026-12-06T18:08:04+00:00",
     "title": "College Graduate Engineer",
     "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/College-Graduate-Engineer_JR0278171"
+   },
+   "workday:intel:/job/India-Bangalore/SOC-Functional-Validation-Engineer_JR0288952": {
+    "first_seen": "2026-12-18T07:03:53+00:00",
+    "kind": "entry",
+    "last_seen": "2026-12-18T07:03:53+00:00",
+    "title": "SOC Functional Validation Engineer",
+    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/SOC-Functional-Validation-Engineer_JR0288952"
    }
   }
  },
  "Interview Kickstart": {
   "ats": "ashby",
   "first_fresher_seen": "2026-11-26T09:04:18+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 1,
   "seen": {
    "ashby:interview-kickstart:bf2a4802-4180-440b-b5bf-5f8058e69846": {
     "first_seen": "2026-11-26T09:04:18+00:00",
     "kind": "intern",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Intern - Software Development Engineer (Backend)",
     "url": "https://jobs.ashbyhq.com/interview-kickstart/bf2a4802-4180-440b-b5bf-5f8058e69846"
    }
@@ -1783,7 +1818,7 @@
  },
  "JFrog": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -1807,14 +1842,14 @@
  },
  "Jupiter": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Kuku FM": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -1822,9 +1857,9 @@
  "LSEG": {
   "ats": "workday",
   "first_fresher_seen": "2026-12-08T17:05:00+00:00",
-  "last_checked": "2026-12-08T17:05:00+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-08T17:05:00+00:00",
-  "open_entry": 1,
+  "open_entry": 0,
   "open_intern": 0,
   "seen": {
    "workday:lseg:/job/IND-BLR-Divyasree-Technopolis/Equity-Index-Data-Analyst_R0125029": {
@@ -1838,63 +1873,63 @@
  },
  "Lam Research": {
   "ats": "eightfold",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "LambdaTest": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Lendingkart": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "LetsTransport": {
   "ats": "freshteam",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "LogiNext": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Lokal": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Loop Health": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Lowe's India": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Lyzr": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -1909,7 +1944,7 @@
  "Meesho": {
   "ats": "lever",
   "first_fresher_seen": "2026-11-27T22:16:49+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-11-29T18:08:07+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -1926,8 +1961,8 @@
  "Micron": {
   "ats": "eightfold",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
@@ -1955,7 +1990,7 @@
    "eightfold:micron:45769047": {
     "first_seen": "2026-12-09T13:27:14+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Engineer, ELV Commissioning",
     "url": "https://micron.eightfold.ai/careers/job/45769047"
    }
@@ -1964,36 +1999,36 @@
  "Microsoft": {
   "ats": "microsoft",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 4,
   "open_intern": 0,
   "seen": {
    "microsoft:microsoft:1970393556913319": {
     "first_seen": "2026-11-27T10:02:08+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Engineer",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393556913319"
    },
    "microsoft:microsoft:1970393556978214": {
     "first_seen": "2026-12-10T21:14:05+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Engineer",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393556978214"
    },
    "microsoft:microsoft:1970393557022190": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Engineer Apprenticeship",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557022190"
    },
    "microsoft:microsoft:1970393557050388": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Engineering",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557050388"
    }
@@ -2001,42 +2036,42 @@
  },
  "Mindtickle": {
   "ats": "lever",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Mintifi": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Mixpanel": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "MoEngage": {
   "ats": "kula",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "MongoDB": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Morgan Stanley": {
   "ats": "eightfold",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -2061,50 +2096,50 @@
  "NVIDIA": {
   "ats": "eightfold",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 7,
   "open_intern": 0,
   "seen": {
    "eightfold:nvidia:893391504263": {
     "first_seen": "2026-11-26T09:04:18+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Power Architecture Engineer",
     "url": "https://nvidia.eightfold.ai/careers/job/893391504263"
    },
    "eightfold:nvidia:893392589950": {
     "first_seen": "2026-11-26T09:04:18+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Power Architecture Engineer",
     "url": "https://nvidia.eightfold.ai/careers/job/893392589950"
    },
    "eightfold:nvidia:893397485077": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "GPU Core Pipeline IP Verification Engineer",
     "url": "https://nvidia.eightfold.ai/careers/job/893397485077"
    },
    "eightfold:nvidia:893398503916": {
     "first_seen": "2026-11-26T09:04:18+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Power Architecture Engineer",
     "url": "https://nvidia.eightfold.ai/careers/job/893398503916"
    },
    "eightfold:nvidia:893398597110": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Verification Engineer, PCIE",
     "url": "https://nvidia.eightfold.ai/careers/job/893398597110"
    },
    "eightfold:nvidia:893398956239": {
     "first_seen": "2026-11-27T10:02:08+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Power Architecture Engineer",
     "url": "https://nvidia.eightfold.ai/careers/job/893398956239"
    },
@@ -2118,7 +2153,7 @@
    "eightfold:nvidia:893399232879": {
     "first_seen": "2026-12-11T17:00:06+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Power Architecture Engineer",
     "url": "https://nvidia.eightfold.ai/careers/job/893399232879"
    }
@@ -2126,28 +2161,28 @@
  },
  "Nanonets": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Nasdaq": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Netlify": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Netskope": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -2155,7 +2190,7 @@
  "New Relic": {
   "ats": "greenhouse",
   "first_fresher_seen": "2026-12-04T14:04:58+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-04T14:04:58+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -2171,14 +2206,14 @@
  },
  "Newton School": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Neysa": {
   "ats": "kula",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -2186,15 +2221,15 @@
  "NielsenIQ": {
   "ats": "smartrecruiters",
   "first_fresher_seen": "2026-12-04T02:27:52+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
    "smartrecruiters:nielseniq:744000165021209": {
     "first_seen": "2026-12-04T02:27:52+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Associate Software Engineer (Java, spring boot, devops, AKS, Cloud)",
     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165021209"
    }
@@ -2226,21 +2261,21 @@
  },
  "Ninjacart": {
   "ats": "freshteam",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Niyo": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Nobroker": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -2248,7 +2283,7 @@
  "Nokia": {
   "ats": "oracle_hcm",
   "first_fresher_seen": "2026-12-02T00:13:18+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-08T03:08:07+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -2264,21 +2299,21 @@
  },
  "Notion": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Observe.AI": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Okta": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -2286,15 +2321,15 @@
  "Onsitego": {
   "ats": "keka",
   "first_fresher_seen": "2026-11-26T09:04:18+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
    "keka:onsitego:170527": {
     "first_seen": "2026-11-26T09:04:18+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Qdigi- Refrigerator Engineers - Chennai & Cochin",
     "url": "https://onsitego.keka.com/careers/jobdetails/170527"
    }
@@ -2302,14 +2337,14 @@
  },
  "Open Financial": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "OpenAI": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -2347,21 +2382,21 @@
  },
  "Outreach": {
   "ats": "lever",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Ozonetel": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Palantir": {
   "ats": "lever",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -2369,15 +2404,15 @@
  "Paxcom": {
   "ats": "keka",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 1,
   "seen": {
    "keka:paxcom:138976": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "intern",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Machine Learning/ AI Intern",
     "url": "https://paxcom.keka.com/careers/jobdetails/138976"
    }
@@ -2386,9 +2421,9 @@
  "PayPal": {
   "ats": "eightfold",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
-  "open_entry": 4,
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
+  "open_entry": 6,
   "open_intern": 1,
   "seen": {
    "eightfold:paypal:274922911270": {
@@ -2422,7 +2457,7 @@
    "eightfold:paypal:274923516746": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Machine Learning Engineer, Fraud (Crypto & Debit Card)",
     "url": "https://paypal.eightfold.ai/careers/job/274923516746"
    },
@@ -2436,7 +2471,7 @@
    "eightfold:paypal:274923870546": {
     "first_seen": "2026-12-15T20:49:10+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Engineer, iOS",
     "url": "https://paypal.eightfold.ai/careers/job/274923870546"
    },
@@ -2457,21 +2492,35 @@
    "eightfold:paypal:274923892411": {
     "first_seen": "2026-12-10T21:14:05+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Engineer, Android",
     "url": "https://paypal.eightfold.ai/careers/job/274923892411"
    },
    "eightfold:paypal:274923921767": {
     "first_seen": "2026-12-17T15:59:25+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Engineer, iOS",
     "url": "https://paypal.eightfold.ai/careers/job/274923921767"
+   },
+   "eightfold:paypal:274923957912": {
+    "first_seen": "2026-12-18T07:03:53+00:00",
+    "kind": "entry",
+    "last_seen": "2026-12-18T07:03:53+00:00",
+    "title": "Software Engineer, Fullstack",
+    "url": "https://paypal.eightfold.ai/careers/job/274923957912"
+   },
+   "eightfold:paypal:274923982879": {
+    "first_seen": "2026-12-18T07:03:53+00:00",
+    "kind": "entry",
+    "last_seen": "2026-12-18T07:03:53+00:00",
+    "title": "Software Engineer",
+    "url": "https://paypal.eightfold.ai/careers/job/274923982879"
    },
    "eightfold:paypal:274924005687": {
     "first_seen": "2026-12-15T20:49:10+00:00",
     "kind": "intern",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Data Science Intern",
     "url": "https://paypal.eightfold.ai/careers/job/274924005687"
    }
@@ -2480,7 +2529,7 @@
  "PayU": {
   "ats": "webpage",
   "first_fresher_seen": "2026-11-26T09:04:18+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-08T17:05:00+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -2503,7 +2552,7 @@
  },
  "Paytm": {
   "ats": "lever",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -2517,7 +2566,7 @@
  },
  "Philips": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -2525,29 +2574,29 @@
  "PhonePe": {
   "ats": "smartrecruiters",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 8,
   "open_intern": 0,
   "seen": {
    "smartrecruiters:phonepe:1000000000003063": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Site Reliability Engineer - On-Prem (1 to 4 Years)",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000003063"
    },
    "smartrecruiters:phonepe:1000000000004056": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Network Delivery Engineer 1",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004056"
    },
    "smartrecruiters:phonepe:1000000000004487": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Site Reliability Engineer - On-Prem (1 to 4 Years)",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004487"
    },
@@ -2561,35 +2610,35 @@
    "smartrecruiters:phonepe:1000000000006623": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Platform Engineer 1",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006623"
    },
    "smartrecruiters:phonepe:1000000000007750": {
     "first_seen": "2026-12-04T02:27:52+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Engineer - iOS",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007750"
    },
    "smartrecruiters:phonepe:1000000000008138": {
     "first_seen": "2026-12-08T17:05:00+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Site Reliability Engineer - AWS (1 to 4 Years) - Bangalore",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008138"
    },
    "smartrecruiters:phonepe:1000000000008144": {
     "first_seen": "2026-12-08T17:05:00+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Site Reliability Engineer - Big Data (1 to 3 Years)",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008144"
    },
    "smartrecruiters:phonepe:1000000000008588": {
     "first_seen": "2026-12-14T16:15:45+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Site Reliability Engineer (1 to 3 Years) - Pune",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008588"
    }
@@ -2597,42 +2646,42 @@
  },
  "Plum": {
   "ats": "kula",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Pocket FM": {
   "ats": "lever",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "PostHog": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Postman": {
   "ats": "workday",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Pure Storage": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Qlik": {
   "ats": "eightfold",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -2640,15 +2689,15 @@
  "Qualcomm": {
   "ats": "eightfold",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
-  "open_entry": 35,
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
+  "open_entry": 37,
   "open_intern": 0,
   "seen": {
    "eightfold:qualcomm:446705160332": {
     "first_seen": "2026-12-08T17:05:00+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "CPU  Software Test Engineer (Server)",
     "url": "https://careers.qualcomm.com/careers/job/446705160332"
    },
@@ -2669,7 +2718,7 @@
    "eightfold:qualcomm:446718623077": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Automotive Audio Systems Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446718623077"
    },
@@ -2683,21 +2732,21 @@
    "eightfold:qualcomm:446719783487": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "2027 Campus Hire_ Engineer_ HW",
     "url": "https://careers.qualcomm.com/careers/job/446719783487"
    },
    "eightfold:qualcomm:446719783557": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "2027 Campus Hire_ Associate Engineer_ HW",
     "url": "https://careers.qualcomm.com/careers/job/446719783557"
    },
    "eightfold:qualcomm:446719783573": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "2027 Campus Hire_Engineer_SW",
     "url": "https://careers.qualcomm.com/careers/job/446719783573"
    },
@@ -2711,21 +2760,21 @@
    "eightfold:qualcomm:446720156834": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Telematics Platform Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446720156834"
    },
    "eightfold:qualcomm:446720181055": {
     "first_seen": "2026-12-14T16:15:45+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "CPU Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446720181055"
    },
    "eightfold:qualcomm:446720515867": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "NPU STA/Timing Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446720515867"
    },
@@ -2774,14 +2823,14 @@
    "eightfold:qualcomm:446720858537": {
     "first_seen": "2026-12-01T04:06:25+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Camera Firmware Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446720858537"
    },
    "eightfold:qualcomm:446720933788": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "GPU Architecture & AI/ML Engineer | IIT or NIT Freshers | 0–3 Years",
     "url": "https://careers.qualcomm.com/careers/job/446720933788"
    },
@@ -2795,7 +2844,7 @@
    "eightfold:qualcomm:446721041865": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "System Performance Engineer (NSP/NPU, AI/ML)",
     "url": "https://careers.qualcomm.com/careers/job/446721041865"
    },
@@ -2823,21 +2872,21 @@
    "eightfold:qualcomm:446721164775": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Automotive Display Software Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446721164775"
    },
    "eightfold:qualcomm:446721212936": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "SystemC Modeling Engineer – Turing AI Accelerator Subsystem",
     "url": "https://careers.qualcomm.com/careers/job/446721212936"
    },
    "eightfold:qualcomm:446721218767": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Engineer - RF SW - M.Tech - Communication background - 2025/26",
     "url": "https://careers.qualcomm.com/careers/job/446721218767"
    },
@@ -2858,21 +2907,21 @@
    "eightfold:qualcomm:446721334036": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "WLAN- Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446721334036"
    },
    "eightfold:qualcomm:446721334066": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Audio Acoustics & Tuning Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446721334066"
    },
    "eightfold:qualcomm:446721334828": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "2027 Campus Hire_ System Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446721334828"
    },
@@ -2900,14 +2949,14 @@
    "eightfold:qualcomm:446721778413": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Associate Engineer - WLAN Firmware",
     "url": "https://careers.qualcomm.com/careers/job/446721778413"
    },
    "eightfold:qualcomm:446721834810": {
     "first_seen": "2026-12-08T03:08:07+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Graphics Compiler Test Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446721834810"
    },
@@ -2928,14 +2977,14 @@
    "eightfold:qualcomm:446722067227": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Video Codec Architecture and Modeling Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446722067227"
    },
    "eightfold:qualcomm:446722076274": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446722076274"
    },
@@ -2949,63 +2998,63 @@
    "eightfold:qualcomm:446722116480": {
     "first_seen": "2026-12-16T21:53:40+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "DFT Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446722116480"
    },
    "eightfold:qualcomm:446722208738": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "SDET - Software Development Engineer in Test",
     "url": "https://careers.qualcomm.com/careers/job/446722208738"
    },
    "eightfold:qualcomm:446722234783": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "CPU Software Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446722234783"
    },
    "eightfold:qualcomm:446722280220": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Multimedia System Performance Engineer for Automotive System Performance Team",
     "url": "https://careers.qualcomm.com/careers/job/446722280220"
    },
    "eightfold:qualcomm:446722343492": {
     "first_seen": "2026-12-17T07:41:18+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446722343492"
    },
    "eightfold:qualcomm:446722449458": {
     "first_seen": "2026-12-04T02:27:52+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Associate Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446722449458"
    },
    "eightfold:qualcomm:446722458331": {
     "first_seen": "2026-12-07T10:25:33+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Camera Firmware Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446722458331"
    },
    "eightfold:qualcomm:446722476109": {
     "first_seen": "2026-12-04T02:27:52+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "FPGA prototyping/FPGA design Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446722476109"
    },
    "eightfold:qualcomm:446722548488": {
     "first_seen": "2026-12-15T20:49:10+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446722548488"
    },
@@ -3016,31 +3065,45 @@
     "title": "Associate Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446722574744"
    },
+   "eightfold:qualcomm:446722627859": {
+    "first_seen": "2026-12-18T07:03:53+00:00",
+    "kind": "entry",
+    "last_seen": "2026-12-18T07:03:53+00:00",
+    "title": "NPU STA/Timing Engineer",
+    "url": "https://careers.qualcomm.com/careers/job/446722627859"
+   },
    "eightfold:qualcomm:446722629747": {
     "first_seen": "2026-12-14T16:15:45+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Engineer -  Audio DSP",
     "url": "https://careers.qualcomm.com/careers/job/446722629747"
+   },
+   "eightfold:qualcomm:446722633775": {
+    "first_seen": "2026-12-18T07:03:53+00:00",
+    "kind": "entry",
+    "last_seen": "2026-12-18T07:03:53+00:00",
+    "title": "ISP Algorithm Development Engineer",
+    "url": "https://careers.qualcomm.com/careers/job/446722633775"
    },
    "eightfold:qualcomm:446722633786": {
     "first_seen": "2026-12-17T15:59:25+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "AI-Assisted ISP Development Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446722633786"
    },
    "eightfold:qualcomm:446722673429": {
     "first_seen": "2026-12-15T20:49:10+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Engineer- Modem Test",
     "url": "https://careers.qualcomm.com/careers/job/446722673429"
    },
    "eightfold:qualcomm:446722764720": {
     "first_seen": "2026-12-17T07:41:18+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "DSP Performance verification Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446722764720"
    }
@@ -3056,15 +3119,15 @@
  "Quizizz (Wayground)": {
   "ats": "lever",
   "first_fresher_seen": "2026-12-02T00:13:18+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 1,
   "seen": {
    "lever:quizizz-wayground:bceb284f-56bd-48a1-9c46-dec05d28dc18": {
     "first_seen": "2026-12-02T00:13:18+00:00",
     "kind": "intern",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Engineer, Intern",
     "url": "https://jobs.lever.co/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18"
    }
@@ -3073,7 +3136,7 @@
  "Razorpay": {
   "ats": "greenhouse",
   "first_fresher_seen": "2026-11-26T09:04:18+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-11-29T18:08:07+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -3089,14 +3152,14 @@
  },
  "Recur Club": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Rocketlane": {
   "ats": "kula",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3104,7 +3167,7 @@
  "Rubrik": {
   "ats": "greenhouse",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-16T21:53:40+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -3134,21 +3197,21 @@
  },
  "S&P Global": {
   "ats": "workday",
-  "last_checked": "2026-12-17T07:41:18+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "SLB": {
   "ats": "eightfold",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "STAGE": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3163,10 +3226,10 @@
  "Salesforce": {
   "ats": "workday",
   "first_fresher_seen": "2026-12-07T10:25:33+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-17T15:59:25+00:00",
   "open_entry": 0,
-  "open_intern": 1,
+  "open_intern": 0,
   "seen": {
    "workday:salesforce:/job/India---Bangalore/Software-Engineering-AMTS_JR307116": {
     "first_seen": "2026-12-08T17:05:00+00:00",
@@ -3200,21 +3263,21 @@
  },
  "Salesloft": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Sarvam AI": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Scaler": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3222,15 +3285,15 @@
  "Scrut": {
   "ats": "keka",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
    "keka:scrut:142893": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "VAPT Engineer",
     "url": "https://scrut.keka.com/careers/jobdetails/142893"
    }
@@ -3245,7 +3308,7 @@
  },
  "Setu": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3253,7 +3316,7 @@
  "Shell": {
   "ats": "workday",
   "first_fresher_seen": "2026-11-29T09:15:47+00:00",
-  "last_checked": "2026-12-16T21:53:40+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-11-30T10:27:18+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -3270,15 +3333,15 @@
  "Shipsy": {
   "ats": "smartrecruiters",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
    "smartrecruiters:shipsy:744000002694405": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Engineer (Fullstack/NodeJs/ReactJs)",
     "url": "https://jobs.smartrecruiters.com/Shipsy/744000002694405"
    }
@@ -3286,14 +3349,14 @@
  },
  "SigNoz": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Sigmoid": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3301,15 +3364,15 @@
  "Signzy": {
   "ats": "keka",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 2,
   "open_intern": 0,
   "seen": {
    "keka:signzy:132868": {
     "first_seen": "2026-12-07T10:25:33+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "QA-1",
     "url": "https://signzy.keka.com/careers/jobdetails/132868"
    },
@@ -3323,7 +3386,7 @@
    "keka:signzy:135178": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "SRE-1",
     "url": "https://signzy.keka.com/careers/jobdetails/135178"
    }
@@ -3331,14 +3394,14 @@
  },
  "Skit.ai": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Skydo": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3346,22 +3409,22 @@
  "Slice": {
   "ats": "kula",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 2,
   "open_intern": 0,
   "seen": {
    "kula:slice:51860": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Engineer 1 - Product Security",
     "url": "https://careers.kula.ai/slice/51860"
    },
    "kula:slice:69195": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Engineer 1 - Information Security",
     "url": "https://careers.kula.ai/slice/69195"
    }
@@ -3369,14 +3432,14 @@
  },
  "Smartsheet": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Snitch": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3384,7 +3447,7 @@
  "Snowflake": {
   "ats": "ashby",
   "first_fresher_seen": "2026-12-16T12:49:03+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-16T21:53:40+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -3400,14 +3463,14 @@
  },
  "Société Générale": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "SolarWinds": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3415,15 +3478,15 @@
  "Sophos": {
   "ats": "ashby",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
    "ashby:sophos:6b42a0ac-2500-4559-a813-2bfa43eb2ea6": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Engineer 1 (Java Developer)",
     "url": "https://jobs.ashbyhq.com/sophos/6b42a0ac-2500-4559-a813-2bfa43eb2ea6"
    }
@@ -3431,28 +3494,28 @@
  },
  "SpotDraft": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Spotify": {
   "ats": "lever",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Sprinklr": {
   "ats": "workday",
-  "last_checked": "2026-12-16T21:53:40+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Spyne": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3460,8 +3523,8 @@
  "Stripe": {
   "ats": "greenhouse",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
@@ -3475,7 +3538,7 @@
    "greenhouse:stripe:8130876": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Engineer, New Grad",
     "url": "https://stripe.com/jobs/search?gh_jid=8130876"
    }
@@ -3484,15 +3547,15 @@
  "Supabase": {
   "ats": "ashby",
   "first_fresher_seen": "2026-12-14T16:15:45+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
    "ashby:supabase:92ed13d7-60f9-47e4-b952-bceae9f74230": {
     "first_seen": "2026-12-14T16:15:45+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "SecOps Engineer (New Zealand/Australia/Japan)",
     "url": "https://jobs.ashbyhq.com/supabase/92ed13d7-60f9-47e4-b952-bceae9f74230"
    }
@@ -3501,7 +3564,7 @@
  "Sutherland": {
   "ats": "smartrecruiters",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-04T02:27:52+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -3517,7 +3580,7 @@
  },
  "Swiggy": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3548,14 +3611,14 @@
  },
  "Teachmint": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Tekion": {
   "ats": "ashby",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3563,7 +3626,7 @@
  "Texas Instruments": {
   "ats": "oracle_hcm",
   "first_fresher_seen": "2026-11-29T18:08:07+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-10T21:14:05+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -3579,21 +3642,21 @@
  },
  "Tide": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Toast": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "ToolJet": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3601,15 +3664,15 @@
  "Truemeds": {
   "ats": "keka",
   "first_fresher_seen": "2026-11-26T09:04:18+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
    "keka:truemeds:86316": {
     "first_seen": "2026-11-26T09:04:18+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Frontend SDE 1",
     "url": "https://truemeds.keka.com/careers/jobdetails/86316"
    }
@@ -3617,21 +3680,21 @@
  },
  "Turing": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Turtlemint": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Twilio": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3639,7 +3702,7 @@
  "Uber": {
   "ats": "uber",
   "first_fresher_seen": "2026-12-08T03:08:07+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-14T16:15:45+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -3656,15 +3719,15 @@
  "Unacademy": {
   "ats": "smartrecruiters",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
    "smartrecruiters:unacademy:743999672726735": {
     "first_seen": "2026-11-25T13:56:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Engineer, Backend",
     "url": "https://jobs.smartrecruiters.com/Unacademy/743999672726735"
    }
@@ -3672,14 +3735,14 @@
  },
  "Unicommerce": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Unilever": {
   "ats": "workday",
-  "last_checked": "2026-12-12T15:59:13+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3703,21 +3766,21 @@
  },
  "Upstox": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "UrbanPiper": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "ValueLabs": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3725,15 +3788,15 @@
  "Veeva": {
   "ats": "lever",
   "first_fresher_seen": "2026-11-26T22:31:54+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
    "lever:veeva:d0704c83-8c0f-4545-8a40-eb48bcfec299": {
     "first_seen": "2026-11-26T22:31:54+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Associate Software Engineer - Test Automation",
     "url": "https://jobs.lever.co/veeva/d0704c83-8c0f-4545-8a40-eb48bcfec299"
    }
@@ -3741,21 +3804,21 @@
  },
  "Vegrow": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Velocity": {
   "ats": "freshteam",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Vernacular.ai": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3763,7 +3826,7 @@
  "Visa": {
   "ats": "webpage",
   "first_fresher_seen": "2026-11-27T22:16:49+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-10T21:14:05+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -3815,8 +3878,8 @@
  "Vodafone": {
   "ats": "eightfold",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 1,
   "open_intern": 0,
   "seen": {
@@ -3844,7 +3907,7 @@
    "eightfold:vodafone:563018698551198": {
     "first_seen": "2026-12-13T14:54:51+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "AM-Network Security and F5 Load Balancer Engineer - BangaloreVOIS",
     "url": "https://vodafone.eightfold.ai/careers/job/563018698551198"
    },
@@ -3859,7 +3922,7 @@
  },
  "Vyapar": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3867,7 +3930,7 @@
  "WebEngage": {
   "ats": "keka",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "last_fresher_seen": "2026-12-01T04:06:25+00:00",
   "open_entry": 0,
   "open_intern": 0,
@@ -3883,28 +3946,28 @@
  },
  "Wells Fargo": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Western Digital": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Whatfix": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Wingify (VWO)": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -3912,9 +3975,9 @@
  "Wipro": {
   "ats": "successfactors",
   "first_fresher_seen": "2026-11-25T13:56:51+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
-  "open_entry": 3,
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
+  "open_entry": 5,
   "open_intern": 0,
   "seen": {
    "successfactors:wipro:196045": {
@@ -3972,6 +4035,13 @@
     "last_seen": "2026-12-04T14:04:58+00:00",
     "title": "MS SQL Facets Developer",
     "url": "https://careers.wipro.com/job/MS-SQL-Facets-Developer/209701-en_US/"
+   },
+   "successfactors:wipro:210861": {
+    "first_seen": "2026-12-18T07:03:53+00:00",
+    "kind": "entry",
+    "last_seen": "2026-12-18T07:03:53+00:00",
+    "title": "DEVELOPER L4",
+    "url": "https://careers.wipro.com/job/DEVELOPER-L4/210861-en_US/"
    },
    "successfactors:wipro:212020": {
     "first_seen": "2026-12-04T14:04:58+00:00",
@@ -4049,6 +4119,13 @@
     "last_seen": "2026-12-10T04:28:31+00:00",
     "title": "DEVELOPER L2",
     "url": "https://careers.wipro.com/job/DEVELOPER-L2/221111-en_US/"
+   },
+   "successfactors:wipro:221260": {
+    "first_seen": "2026-12-18T07:03:53+00:00",
+    "kind": "entry",
+    "last_seen": "2026-12-18T07:03:53+00:00",
+    "title": "DEVELOPER L4",
+    "url": "https://careers.wipro.com/job/DEVELOPER-L4/221260-en_US/"
    },
    "successfactors:wipro:221361": {
     "first_seen": "2026-11-28T17:43:54+00:00",
@@ -4337,6 +4414,13 @@
     "title": "DEVELOPER L4",
     "url": "https://careers.wipro.com/job/DEVELOPER-L4/225488-en_US/"
    },
+   "successfactors:wipro:225995": {
+    "first_seen": "2026-12-18T07:03:53+00:00",
+    "kind": "entry",
+    "last_seen": "2026-12-18T07:03:53+00:00",
+    "title": "DEVELOPER L4(CONTRACT)",
+    "url": "https://careers.wipro.com/job/DEVELOPER-L4%28CONTRACT%29/225995-en_US/"
+   },
    "successfactors:wipro:226664": {
     "first_seen": "2026-12-14T16:15:45+00:00",
     "kind": "entry",
@@ -4361,7 +4445,7 @@
    "successfactors:wipro:227760": {
     "first_seen": "2026-12-17T15:59:25+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Commvault Engineer",
     "url": "https://careers.wipro.com/job/Commvault-Engineer/227760-en_US/"
    },
@@ -4371,33 +4455,40 @@
     "last_seen": "2026-12-17T15:59:25+00:00",
     "title": "DEVELOPER L4",
     "url": "https://careers.wipro.com/job/DEVELOPER-L4/227777-en_US/"
+   },
+   "successfactors:wipro:228178": {
+    "first_seen": "2026-12-18T07:03:53+00:00",
+    "kind": "entry",
+    "last_seen": "2026-12-18T07:03:53+00:00",
+    "title": "AUTOMATION ENGINEER L3",
+    "url": "https://careers.wipro.com/job/AUTOMATION-ENGINEER-L3/228178-en_US/"
    }
   }
  },
  "Wise": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Wiz": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Workday": {
   "ats": "workday",
-  "last_checked": "2026-12-17T07:41:18+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Yugabyte": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
@@ -4405,22 +4496,22 @@
  "Zebra Technologies": {
   "ats": "workday",
   "first_fresher_seen": "2026-11-26T09:04:18+00:00",
-  "last_checked": "2026-12-17T15:59:25+00:00",
-  "last_fresher_seen": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
+  "last_fresher_seen": "2026-12-18T07:03:53+00:00",
   "open_entry": 2,
   "open_intern": 0,
   "seen": {
    "workday:zebra-technologies:/job/Bengaluru-India/Computer-Vision-Developer-1_JR103371": {
     "first_seen": "2026-11-26T09:04:18+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Computer Vision Developer-1",
     "url": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Bengaluru-India/Computer-Vision-Developer-1_JR103371"
    },
    "workday:zebra-technologies:/job/Bengaluru-India/Software-Engineer--Professional-I_JR104145": {
     "first_seen": "2026-12-17T15:59:25+00:00",
     "kind": "entry",
-    "last_seen": "2026-12-17T15:59:25+00:00",
+    "last_seen": "2026-12-18T07:03:53+00:00",
     "title": "Software Engineer, Professional I",
     "url": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Bengaluru-India/Software-Engineer--Professional-I_JR104145"
    },
@@ -4463,70 +4554,70 @@
  },
  "Zeta": {
   "ats": "lever",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Zetwerk": {
   "ats": "freshteam",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Zinnia": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Zinnov": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Zluri": {
   "ats": "keka",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Zoho": {
   "ats": "webpage",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Zolve": {
   "ats": "freshteam",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "Zscaler": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "dunnhumby": {
   "ats": "greenhouse",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
  },
  "ixigo": {
   "ats": "smartrecruiters",
-  "last_checked": "2026-12-17T15:59:25+00:00",
+  "last_checked": "2026-12-18T07:03:53+00:00",
   "open_entry": 0,
   "open_intern": 0,
   "seen": {}
